@@ -1,0 +1,80 @@
+<form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+
+  <!-- Name -->
+  <label>Name:</label>
+  <input type="text" formControlName="name"placeholder="Abcdef"><br>
+
+  <div class="text-danger"
+       *ngIf="registerForm.get('name')?.touched && registerForm.get('name')?.invalid">
+    <small>Name is required</small>
+  </div>
+
+  <br>
+
+  <!-- Mobile -->
+  <label>Mobile:</label>
+  <input type="text" formControlName="mobilenumber"placeholder="1234567890"><br>
+
+  <div class="text-danger"
+       *ngIf="registerForm.get('mobilenumber')?.touched && registerForm.get('mobilenumber')?.invalid">
+
+    <small *ngIf="registerForm.get('mobilenumber')?.errors?.['required']">
+      Please enter mobile number
+    </small>
+
+    <small *ngIf="registerForm.get('mobilenumber')?.errors?.['pattern']">
+      Mobile number must be 10 digits
+    </small>
+
+  </div>
+
+  <br>
+
+  <!-- Email -->
+  <label>Email:</label>
+  <input type="email" formControlName="email"placeholder="abcd23@gmail.com"><br>
+
+  <div class="text-danger"
+       *ngIf="registerForm.get('email')?.touched && registerForm.get('email')?.invalid">
+
+    <small *ngIf="registerForm.get('email')?.errors?.['required']">
+      Please enter email
+    </small>
+
+    <small *ngIf="registerForm.get('email')?.errors?.['pattern']">
+      Email must be lowercase and contain @ symbol
+    </small>
+
+  </div>
+
+  <br>
+
+  <!-- Password -->
+  <label>Password:</label>
+  <input type="password" formControlName="password"><br>
+
+  <div class="text-danger"
+       *ngIf="registerForm.get('password')?.touched && registerForm.get('password')?.invalid">
+
+    <small *ngIf="registerForm.get('password')?.errors?.['required']">
+      Please enter password
+    </small>
+
+    <small *ngIf="registerForm.get('password')?.errors?.['minlength']">
+      Password must be at least 6 characters
+    </small>
+
+  </div>
+
+  <br>
+
+  <button type="submit">
+  Register
+</button>
+
+
+</form>
+
+
+
+

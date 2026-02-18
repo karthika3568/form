@@ -1,0 +1,21 @@
+<form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+  <label>Email:</label>
+  <input type="email" formControlName="email" placeholder="abcd23@gmail.com"><br><br>
+
+  <label>Password:</label>
+  <input type="password" formControlName="password"><br><br>
+   <div class="text-danger"
+       *ngIf="loginForm.get('password')?.touched && loginForm.get('password')?.invalid">
+
+    <small *ngIf="loginForm.get('password')?.errors?.['required']">
+      Password is required
+    </small>
+
+    <small *ngIf="loginForm.get('password')?.errors?.['minlength']">
+      Password minimum 4 characters irukanum
+    </small>
+
+</div>
+
+  <button type="submit">Login</button><br><br>
+</form>

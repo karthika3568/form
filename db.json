@@ -1,0 +1,88 @@
+{
+  "user": [
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghjkkkk",
+      "id": 1
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "ASDFGHJKL",
+      "id": 2
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghjkl",
+      "id": 3
+    },
+    {
+      "name": "mathan",
+      "mobilenumber": "6383322001",
+      "email": "mathan2005@gamil.com",
+      "password": "mkasdfgj",
+      "id": 4
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghjk",
+      "id": 5
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "ASDFGHJK",
+      "id": 6
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghjkl",
+      "id": 7
+    },
+    {
+      "name": "Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghj",
+      "id": 8
+    },
+    {
+      "name": "Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghj",
+      "id": 9
+    },
+    {
+      "name": "Karthika",
+      "mobilenumber": "6383322001",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "mathan@2005",
+      "id": 10
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "asdfghjk",
+      "id": 11
+    },
+    {
+      "name": "Karthika Karthika",
+      "mobilenumber": "6374036592",
+      "email": "ganesankarthika2005@gmail.com",
+      "password": "A@sdfghj",
+      "id": 12
+    }
+  ]
+}
